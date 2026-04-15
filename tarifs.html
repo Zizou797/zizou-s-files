@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarifs - Teranga Cloud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">☁️ Teranga Cloud</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="infrastructure.html">Infrastructure</a></li>
+                <li><a href="tarifs.html" style="color: #ff6600;">Tarifs</a></li>
+            </ul>
+        </nav>
+        <a href="client.html" class="btn-client">Mon Espace Client</a>
+    </header>
+
+    <main id="contenu-tarifs">
+        
+        <section class="en-tete-tarifs">
+            <h1>Nos Plans d'Hébergement</h1>
+            <p>Basculez entre la facturation mensuelle et annuelle pour voir vos économies.</p>
+            <button id="btn-toggle-prix" onclick="changerFacturation()">Voir les prix Annuels (-15%)</button>
+        </section>
+
+        <section class="cartes-container">
+            <div class="carte-prix">
+                <h2>Starter Web</h2>
+                <p class="description">Pour les blogs et sites vitrines.</p>
+                <p class="prix"><span id="prix-mutualise">2 000</span> FCFA <span class="periode">/ mois</span></p>
+                <ul>
+                    <li>Domaine .sn gratuit</li>
+                    <li>50 Go SSD</li>
+                    <li>Bande passante illimitée</li>
+                </ul>
+                <a href="commande.html?plan=mutualise" class="btn-commander">Choisir</a>
+            </div>
+
+            <div class="carte-prix populaire">
+                <div class="badge">LE PLUS CHOISI</div>
+                <h2>Cloud Pro VPS</h2>
+                <p class="description">Pour les boutiques e-commerce.</p>
+                <p class="prix"><span id="prix-vps">35 000</span> FCFA <span class="periode">/ mois</span></p>
+                <ul>
+                    <li>4 Go RAM dédiée</li>
+                    <li>100 Go SSD NVMe</li>
+                    <li>Accès Root complet</li>
+                </ul>
+                <a href="commande.html?plan=vps" class="btn-commander">Choisir</a>
+            </div>
+
+            <div class="carte-prix">
+                <h2>Serveur Dédié</h2>
+                <p class="description">Pour les applications critiques.</p>
+                <p class="prix"><span id="prix-dedie">85 000</span> FCFA <span class="periode">/ mois</span></p>
+                <ul>
+                    <li>16 Go RAM ECC</li>
+                    <li>2x 500 Go SSD (RAID)</li>
+                    <li>Support VIP 24/7</li>
+                </ul>
+                <a href="commande.html?plan=dedie" class="btn-commander">Choisir</a>
+            </div>
+        </section>
+
+        <section class="guide-choix">
+            <h2>Besoin d'aide pour choisir ?</h2>
+            <p>Cliquez sur le profil qui vous correspond :</p>
+            
+            <div class="boutons-guide">
+                <button onclick="afficherRecommandation('petit')">Site Vitrine / Blog</button>
+                <button onclick="afficherRecommandation('moyen')">Boutique en ligne</button>
+                <button onclick="afficherRecommandation('grand')">Application Bancaire</button>
+            </div>
+
+            <div id="boite-recommandation" style="display: none;">
+                <h3 id="titre-reco"></h3>
+                <p id="texte-reco"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

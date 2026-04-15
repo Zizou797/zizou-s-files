@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - Espace Client</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">☁️ Teranga Cloud</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Retour à l'accueil</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-centrale">
+        <div style="max-width: 400px; margin: 60px auto; background-color: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+            <h2 style="text-align: center; color: #0a192f; margin-bottom: 30px;">Espace Client</h2>
+            
+            <form onsubmit="event.preventDefault(); alert('Connexion réussie (Simulation) !');">
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px; font-weight: bold;">Email :</label>
+                    <input type="email" required placeholder="votre@email.com" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px; font-weight: bold;">Mot de passe :</label>
+                    <input type="password" required placeholder="••••••••" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                </div>
+                
+                <button type="submit" style="width: 100%; padding: 12px; background-color: #ff6600; color: white; border: none; border-radius: 5px; font-size: 16px; font-weight: bold; cursor: pointer;">Se connecter</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

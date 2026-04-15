@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commander - Teranga Cloud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">☁️ Teranga Cloud</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="tarifs.html">Tarifs</a></li>
+            </ul>
+        </nav>
+        <a href="client.html" class="btn-client">Mon Espace Client</a>
+    </header>
+
+    <main class="page-commande">
+        <h1>Finaliser votre commande</h1>
+        
+        <div class="container-commande">
+            <div class="resume-panier">
+                <h2>Votre Panier</h2>
+                <div class="details-plan">
+                    <p><strong>Offre choisie :</strong> <span id="nom-plan">Chargement...</span></p>
+                    <p><strong>Prix :</strong> <span id="prix-plan" style="font-size: 24px; color: #ff6600; font-weight: bold;">0 FCFA</span></p>
+                </div>
+                
+                <label for="cycle-facturation">Cycle de facturation :</label>
+                <select id="cycle-facturation" onchange="mettreAJourPrix()">
+                    <option value="mensuel">Mensuel</option>
+                    <option value="annuel">Annuel (-15%)</option>
+                </select>
+            </div>
+
+            <div class="formulaire-client">
+                <h2>Informations de facturation</h2>
+                <form onsubmit="validerCommande(event)">
+                    <div class="groupe-form">
+                        <label>Nom complet :</label>
+                        <input type="text" required placeholder="Ex: Amadou DIOP">
+                    </div>
+                    
+                    <div class="groupe-form">
+                        <label>Adresse Email :</label>
+                        <input type="email" required placeholder="amadou@email.sn">
+                    </div>
+
+                    <div class="groupe-form">
+                        <label>Nom de domaine souhaité :</label>
+                        <input type="text" placeholder="mon-entreprise.sn">
+                    </div>
+
+                    <div class="groupe-form">
+                        <label>Moyen de paiement :</label>
+                        <select required>
+                            <option value="">-- Choisissez --</option>
+                            <option value="wave">Wave</option>
+                            <option value="orange-money">Orange Money</option>
+                            <option value="carte">Carte Bancaire</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-valider">Payer et Créer mon serveur</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
